@@ -628,7 +628,7 @@ namespace
 						mod->GetGlobalVar(n, &varName, &nameSpace, &typeId);
 
 						// Check if both name and namespace match
-						if (name == varName && scope == nameSpace)
+						if (name == varName && (scope == nameSpace || strlen(nameSpace) == 0))
 						{
 							ptr = mod->GetAddressOfGlobalVar(n);
 							break;
